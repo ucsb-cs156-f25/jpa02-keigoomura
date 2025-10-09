@@ -46,9 +46,16 @@ public class TeamTest {
 
     @Test
     public void equals_returns_false_for_different_members() {
-        Team t = new Team("Different Team");
+        Team t = new Team(team.getName());
         t.addMember("Bob");
         assert(!team.equals(t));
+    }
+
+    @Test 
+    public void equals_returns_false_for_different_team_and_members() {
+        Team t = new Team("Different Team");
+        t.addMember("Bob");
+        assert(!team.equals(t)); 
     }
 
     @Test
